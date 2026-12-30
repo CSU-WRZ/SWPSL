@@ -45,7 +45,9 @@ public: // 【build (WPSL)index】
   void removeRedundantLabel(int topK);
 
 public: // 【graph, order/rank】
-  int nodenum, edgenum;
+  // int nodenum, edgenum;
+  int nodenum = 0;
+  long long int edgenum = 0;
   vector<vector<pair<int, int>>> Neighbor; // Neighbor[ID1].emplace_back(make_pair(ID2, weight))
   vector<int> NodeOrder, vNodeOrder;       // NodeOrder[nodeID]=order, vNodeOrder[order]=nodeID
   string orderPath;
